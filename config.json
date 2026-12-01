@@ -1,4 +1,6 @@
 {
   "notice": null,
-  "disabled": []
+  "disabled": [],
+  "supabaseURL": "https://owlcyhopdifljtlybucw.supabase.co",
+  "supabaseKey": "sb_publishable_zOwsGymBun8JF-DDDMYgeg_xHLeAtVd"
 }
