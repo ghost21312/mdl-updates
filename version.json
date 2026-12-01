@@ -1,7 +1,16 @@
 {
-  "build": 0,
-  "version": "1.0",
-  "ipa": "https://github.com/ghost21312/mdl-updates/releases",
-  "notes": [],
-  "mandatory": false
+  "build": 36,
+  "version": "1.0.1",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.1-36.ipa",
+  "page": "https://github.com/ghost21312/mdl-updates",
+  "notes": [
+    "Configuração nova: uma pergunta por tela, com IA nas respostas abertas",
+    "Meta de calorias e macros calculada (TMB Mifflin–St Jeor)",
+    "Aba Treino com 876 exercícios, treino ao vivo, timer e mapa muscular",
+    "Aba Grupo com ranking diário, semanal e feed",
+    "Aviso na hora certa, alarme por atividade e sincronização com o Calendário",
+    "Pontos de 0 a 100 por dia, iguais para todos"
+  ],
+  "mandatory": false,
+  "published": "2026-12-01T21:43:19Z"
 }
