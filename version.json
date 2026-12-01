@@ -1,16 +1,15 @@
 {
-  "build": 39,
-  "version": "1.0.2",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.2-39.ipa",
+  "build": 42,
+  "version": "1.0.3",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.3-42.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Configuração nova, uma pergunta por tela, com IA",
-    "Meta de calorias e macros calculada para você",
-    "Aba Treino: 876 exercícios, treino ao vivo e mapa muscular",
-    "Aba Grupo: ranking diário, semanal e feed com amigos",
-    "Avisos na hora certa, alarmes e Calendário do iPhone",
-    "Pontos de 0 a 100 por dia, iguais para todos"
+    "Rotina montada numa conversa, uma pergunta por vez",
+    "Trabalho com opções: CLT, negócio próprio, freelancer, estágio",
+    "Estudo com opções: escola, faculdade, curso técnico, estudo por conta",
+    "Pergunta o que você já faz e o que quer começar a fazer",
+    "Revisão da semana antes de salvar, com ajuste de cada atividade"
   ],
   "mandatory": false,
-  "published": "2026-12-01T22:20:00Z"
+  "published": "2026-12-01T22:54:57Z"
 }
