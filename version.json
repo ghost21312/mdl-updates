@@ -1,15 +1,17 @@
 {
-  "build": 51,
-  "version": "1.0.7",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.7-51.ipa",
+  "build": 53,
+  "version": "1.0.8",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.8-53.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.8-53-live.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Corrida com GPS: mapa do percurso, km, tempo, ritmo e parciais, mesmo com a tela bloqueada",
-    "Hoje: ranking no topo e todas as atividades do dia como cards",
-    "Perfil no grupo: foto e banner (imagem ou GIF), bio, treino e o que fez hoje",
-    "Treino: \"Treinar agora\" ou \"Registrar feito\"; arraste para excluir",
-    "Correções: notificação fechando o app e fotos do feed passando da borda"
+    "Comida com IA: foto do prato ou descrição em texto, com resumo, correção e quantidades editáveis",
+    "Montar qualquer alimento com IA (ex.: café com leite) com medidas como copo Stanley; fica no seu histórico",
+    "Seu PPL no app, separado por músculo, com rodízio e sugestões",
+    "Peso fantasma da última vez e gráfico de progressão de carga",
+    "Treinos do grupo: publique o seu e copie o dos outros",
+    "Card ao vivo na tela de bloqueio no treino e na corrida; mapa já mostra onde você está"
   ],
   "mandatory": true,
-  "published": "2026-12-02T01:02:20Z"
+  "published": "2026-12-02T02:34:55Z"
 }
