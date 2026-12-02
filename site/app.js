@@ -18,7 +18,12 @@ packages().catch(() => node("version").textContent = "Falha ao consultar a atual
 const route = new URLSearchParams(location.search).get("route");
 if (route === "grupo" || /^invite:[0-9a-f-]{36}$/i.test(route || "")) {
   node("event").hidden = false;
-  node("open").href = route === "grupo" ? "medellin://profile" : "medellin://invites/" + route.slice(7);
+  const destination = route === "grupo" ? "medellin://profile" : "medellin://invites/" + route.slice(7);
+  node("open").href = destination;
+  if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
+    history.replaceState(null, "", location.pathname);
+    location.assign(destination);
+  }
 }
 const endpoint = "https://owlcyhopdifljtlybucw.supabase.co/functions/v1/web-push-link";
 if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
