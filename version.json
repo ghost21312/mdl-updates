@@ -1,18 +1,18 @@
 {
-  "build": 81,
-  "version": "1.0.18",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
+  "build": 85,
+  "version": "1.0.19",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Convites: confirmado em verde com check, pendente diferenciado",
-    "Cancelar ou excluir corrida e treino (o amigo é avisado)",
-    "Dynamic Island do treino no tamanho certo, sem cortes",
-    "Fotos reais dos exercícios na tela de bloqueio",
-    "Mapa real com partida, trajeto e amigos por perto",
-    "Pacote básico para Scarlet e completo para SideInstaller"
+    "Corrige o loop de atualização no Scarlet",
+    "Atualizar com Scarlet de volta: um toque, instala sozinho",
+    "Hoje mostra todos os compromissos do dia em ordem",
+    "Compromissos marcados não somem mais (corte, médico…)",
+    "Card para liberar o Calendário do iPhone",
+    "Convites: confirmado em verde, cancelar ou excluir"
   ],
   "mandatory": true,
-  "published": "2026-12-02T17:07:53Z",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81-completa.ipa"
+  "published": "2026-12-02T18:01:46Z"
 }
