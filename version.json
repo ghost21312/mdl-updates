@@ -2,7 +2,6 @@
   "build": 81,
   "version": "1.0.18",
   "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81-completa.ipa",
   "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
@@ -14,5 +13,6 @@
     "Pacote básico para Scarlet e completo para SideInstaller"
   ],
   "mandatory": true,
-  "published": "2026-12-02T17:07:53Z"
+  "published": "2026-12-02T17:07:53Z",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81-completa.ipa"
 }
