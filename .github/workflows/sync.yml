@@ -1,0 +1,25 @@
+name: Importar release iOS testada
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency: importar-release
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar e publicar os dois pacotes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/import_release.py
+          if ! git diff --quiet -- version.json; then
+            git add ipa version.json
+            git config user.name "Medellin CI"
+            git config user.email "ci@users.noreply.github.com"
+            git commit -m "Publicar atualização iOS verificada"
+            git push
+          fi
