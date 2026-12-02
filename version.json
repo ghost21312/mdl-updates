@@ -1,15 +1,15 @@
 {
-  "build": 49,
-  "version": "1.0.5",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.5-49.ipa",
+  "build": 51,
+  "version": "1.0.7",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.7-51.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Busca de alimentos: 597 alimentos brasileiros (TACO) com kcal e macros",
-    "Quantidade em gramas ou medida caseira: colher, xícara, unidade",
-    "Produtos de marca pelo Open Food Facts",
-    "Mapa muscular anatômico e opção de excluir treinos",
-    "Permissões mostram o motivo quando falham e levam aos Ajustes"
+    "Corrida com GPS: mapa do percurso, km, tempo, ritmo e parciais, mesmo com a tela bloqueada",
+    "Hoje: ranking no topo e todas as atividades do dia como cards",
+    "Perfil no grupo: foto e banner (imagem ou GIF), bio, treino e o que fez hoje",
+    "Treino: \"Treinar agora\" ou \"Registrar feito\"; arraste para excluir",
+    "Correções: notificação fechando o app e fotos do feed passando da borda"
   ],
   "mandatory": true,
-  "published": "2026-12-02T00:36:37Z"
+  "published": "2026-12-02T01:02:20Z"
 }
