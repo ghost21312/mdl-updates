@@ -1,18 +1,18 @@
 {
-  "build": 74,
-  "version": "1.0.15",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74.ipa",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74-completa.ipa",
-  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74-push.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74.ipa",
+  "build": 77,
+  "version": "1.0.16",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77.ipa",
+  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77-completa.ipa",
+  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77-push.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Transferência completa entre instalações (Scarlet → SideInstaller): registros, fotos, áudios, configurações, conta do grupo e chave da IA",
-    "Receber transferência já na primeira tela do app novo",
-    "Atualização para quem instala pelo SideInstaller (versão completa, com tela de bloqueio ao vivo)",
-    "Aviso antes da assinatura de 7 dias do SideInstaller vencer",
-    "Jornal: imagens das matérias; sem imagem, o card fica sem o espaço vazio"
+    "Corrige a transferência completa (arquivos com caminho errado); o arquivo já gerado volta a funcionar",
+    "Atualizar pelo SideInstaller em um toque (instala a versão completa direto)",
+    "Perfil novo: banner grande com GIF, nome personalizado, @tag, bio, recado no balão, seguindo/seguidores/estrelas",
+    "Busca por @tag no Descobrir",
+    "Backup não trava mais por foto antiga que não existe no aparelho"
   ],
   "mandatory": true,
-  "published": "2026-12-02T14:06:54Z"
+  "published": "2026-12-02T15:20:33Z"
 }
