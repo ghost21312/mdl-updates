@@ -1,15 +1,17 @@
 {
-  "build": 57,
-  "version": "1.0.9",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.9-57.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.9-57-live.ipa",
+  "build": 61,
+  "version": "1.0.10",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.10-61.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.10-61-live.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Atualizar pelo Scarlet de novo como botão principal (instala direto); Salvar em Arquivos como alternativa",
-    "Hoje em ordem cronológica: do acordar até dormir, com horário também em Alimentação (próxima refeição), Água e Café",
-    "Rotina: corrida 6:30, café da manhã 7:45, compromissos da manhã a partir de 8:30",
-    "Academia aparece com o horário do treino da agenda"
+    "Assistente com IA no Hoje, Agenda e Treino: fale ou escreva para mudar a rotina ou montar seu treino; confirme no card",
+    "Pontos mais justos: treino e corrida valem mais que autocuidado, e cada card mostra quanto vale",
+    "Leitura: registre livro, páginas e resumo; diário de leitura",
+    "Compromissos do dia (barbeiro, médico…) aparecem em Hoje na ordem do horário",
+    "Sua rotina: leitura 8:30, academia 15:30; ajuste de enquadramento da foto e do banner do perfil",
+    "Atualizar pelo Scarlet direto, com um toque"
   ],
   "mandatory": true,
-  "published": "2026-12-02T09:47:44Z"
+  "published": "2026-12-02T11:44:34Z"
 }
