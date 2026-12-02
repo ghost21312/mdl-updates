@@ -1,15 +1,15 @@
 {
-  "build": 42,
-  "version": "1.0.3",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.3-42.ipa",
+  "build": 49,
+  "version": "1.0.5",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.5-49.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Rotina montada numa conversa, uma pergunta por vez",
-    "Trabalho com opções: CLT, negócio próprio, freelancer, estágio",
-    "Estudo com opções: escola, faculdade, curso técnico, estudo por conta",
-    "Pergunta o que você já faz e o que quer começar a fazer",
-    "Revisão da semana antes de salvar, com ajuste de cada atividade"
+    "Busca de alimentos: 597 alimentos brasileiros (TACO) com kcal e macros",
+    "Quantidade em gramas ou medida caseira: colher, xícara, unidade",
+    "Produtos de marca pelo Open Food Facts",
+    "Mapa muscular anatômico e opção de excluir treinos",
+    "Permissões mostram o motivo quando falham e levam aos Ajustes"
   ],
-  "mandatory": false,
-  "published": "2026-12-01T22:54:57Z"
+  "mandatory": true,
+  "published": "2026-12-02T00:36:37Z"
 }
