@@ -1,18 +1,19 @@
 {
-  "build": 66,
-  "version": "1.0.12",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66-simples.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66-simples.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66.ipa",
+  "build": 71,
+  "version": "1.0.14",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
+  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71-push.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71-completa.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Tela de bloqueio ao vivo: corrida com mapa do percurso, tempo, km, ritmo, calorias, pausar e finalizar",
-    "Treino na tela de bloqueio: exercício, série atual, descanso e botão Feito, sem abrir o app",
-    "Dynamic Island: cronômetro da corrida e descanso/série do treino; segure para ver os controles",
-    "Foto e banner do perfil: escolher de Arquivos (imagem ou GIF), além da galeria",
-    "Descanso com pausar, pular e aviso no fim; avança sozinho para o próximo exercício",
-    "Configurações → Atividades ao vivo"
+    "Corrige o loop de atualização: o card usa a versão que o Scarlet instala (a com tela de bloqueio fica opcional e volta sozinha se não instalar)",
+    "Novo nome e ícone: Medellin, com o leão verde e a nova paleta",
+    "Notificações com textos da sua rotina, ações rápidas e toque abrindo a tela certa",
+    "Central de notificações no sino do Hoje",
+    "Convite para correr ou treinar pelo perfil do amigo, com foto e aviso de resposta",
+    "Atividades extras pelo assistente, áreas da vida e Jornal Medellin"
   ],
   "mandatory": true,
-  "published": "2026-12-02T12:32:35Z"
+  "published": "2026-12-02T12:58:10Z"
 }
