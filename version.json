@@ -1,18 +1,16 @@
 {
-  "build": 77,
-  "version": "1.0.16",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77.ipa",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77-completa.ipa",
-  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77-push.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.16-77.ipa",
+  "build": 79,
+  "version": "1.0.17",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79.ipa",
+  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Corrige a transferência completa (arquivos com caminho errado); o arquivo já gerado volta a funcionar",
-    "Atualizar pelo SideInstaller em um toque (instala a versão completa direto)",
-    "Perfil novo: banner grande com GIF, nome personalizado, @tag, bio, recado no balão, seguindo/seguidores/estrelas",
-    "Busca por @tag no Descobrir",
-    "Backup não trava mais por foto antiga que não existe no aparelho"
+    "Fotos de exercícios e mapa GPS nas atividades ao vivo",
+    "Ícone do leão e controles compactos na Dynamic Island",
+    "Cancelamento de convites e lembretes de 10 e 5 minutos",
+    "Pacote básico para Scarlet e completo para SideInstaller"
   ],
   "mandatory": true,
-  "published": "2026-12-02T15:20:33Z"
+  "published": "2026-12-02T16:44:03Z"
 }
