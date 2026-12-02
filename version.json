@@ -1,17 +1,17 @@
 {
-  "build": 61,
-  "version": "1.0.10",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.10-61.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.10-61-live.ipa",
+  "build": 63,
+  "version": "1.0.11",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.11-63.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.11-63-live.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Assistente com IA no Hoje, Agenda e Treino: fale ou escreva para mudar a rotina ou montar seu treino; confirme no card",
-    "Pontos mais justos: treino e corrida valem mais que autocuidado, e cada card mostra quanto vale",
-    "Leitura: registre livro, páginas e resumo; diário de leitura",
-    "Compromissos do dia (barbeiro, médico…) aparecem em Hoje na ordem do horário",
-    "Sua rotina: leitura 8:30, academia 15:30; ajuste de enquadramento da foto e do banner do perfil",
-    "Atualizar pelo Scarlet direto, com um toque"
+    "Descobrir: busque pessoas, siga, dê estrelas e veja sugestões da sua cidade e com hábitos parecidos",
+    "Corrida em grupo: convide amigos com horário e ponto de partida; aceitar ou recusar no card",
+    "Aviso ao chegar no ponto de partida e no horário da corrida em grupo",
+    "Amigos correndo aparecem no seu mapa com rastro e cor próprios, com métricas do grupo",
+    "Notícias do dia (corrida, academia, dieta, livros e sua cidade), atualizadas a cada 2 horas",
+    "Tocar na notificação abre o app no lugar certo"
   ],
   "mandatory": true,
-  "published": "2026-12-02T11:44:34Z"
+  "published": "2026-12-02T12:08:33Z"
 }
