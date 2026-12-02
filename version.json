@@ -1,18 +1,18 @@
 {
-  "build": 71,
-  "version": "1.0.14",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
-  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71-push.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
+  "build": 74,
+  "version": "1.0.15",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74.ipa",
+  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74-completa.ipa",
+  "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74-push.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.15-74.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Corrige o loop de atualização: o card usa a versão que o Scarlet instala (a com tela de bloqueio fica opcional e volta sozinha se não instalar)",
-    "Novo nome e ícone: Medellin, com o leão verde e a nova paleta",
-    "Notificações com textos da sua rotina, ações rápidas e toque abrindo a tela certa",
-    "Central de notificações no sino do Hoje",
-    "Convite para correr ou treinar pelo perfil do amigo, com foto e aviso de resposta",
-    "Atividades extras pelo assistente, áreas da vida e Jornal Medellin"
+    "Transferência completa entre instalações (Scarlet → SideInstaller): registros, fotos, áudios, configurações, conta do grupo e chave da IA",
+    "Receber transferência já na primeira tela do app novo",
+    "Atualização para quem instala pelo SideInstaller (versão completa, com tela de bloqueio ao vivo)",
+    "Aviso antes da assinatura de 7 dias do SideInstaller vencer",
+    "Jornal: imagens das matérias; sem imagem, o card fica sem o espaço vazio"
   ],
   "mandatory": true,
-  "published": "2026-12-02T12:58:10Z"
+  "published": "2026-12-02T14:06:54Z"
 }
