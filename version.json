@@ -4,7 +4,6 @@
   "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
   "ipaPush": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71-push.ipa",
   "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.14-71-completa.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
     "Corrige o loop de atualização: o card usa a versão que o Scarlet instala (a com tela de bloqueio fica opcional e volta sozinha se não instalar)",
