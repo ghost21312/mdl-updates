@@ -1,16 +1,18 @@
 {
-  "build": 79,
-  "version": "1.0.17",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79.ipa",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.17-79.ipa",
+  "build": 81,
+  "version": "1.0.18",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
+  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.18-81.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Fotos de exercícios e mapa GPS nas atividades ao vivo",
-    "Ícone do leão e controles compactos na Dynamic Island",
-    "Cancelamento de convites e lembretes de 10 e 5 minutos",
+    "Convites: confirmado em verde com check, pendente diferenciado",
+    "Cancelar ou excluir corrida e treino (o amigo é avisado)",
+    "Dynamic Island do treino no tamanho certo, sem cortes",
+    "Fotos reais dos exercícios na tela de bloqueio",
+    "Mapa real com partida, trajeto e amigos por perto",
     "Pacote básico para Scarlet e completo para SideInstaller"
   ],
   "mandatory": true,
-  "published": "2026-12-02T16:44:03Z"
+  "published": "2026-12-02T17:07:53Z"
 }
