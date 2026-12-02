@@ -1,17 +1,18 @@
 {
-  "build": 63,
-  "version": "1.0.11",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.11-63.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.11-63-live.ipa",
+  "build": 66,
+  "version": "1.0.12",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66-simples.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.12-66.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Descobrir: busque pessoas, siga, dê estrelas e veja sugestões da sua cidade e com hábitos parecidos",
-    "Corrida em grupo: convide amigos com horário e ponto de partida; aceitar ou recusar no card",
-    "Aviso ao chegar no ponto de partida e no horário da corrida em grupo",
-    "Amigos correndo aparecem no seu mapa com rastro e cor próprios, com métricas do grupo",
-    "Notícias do dia (corrida, academia, dieta, livros e sua cidade), atualizadas a cada 2 horas",
-    "Tocar na notificação abre o app no lugar certo"
+    "Tela de bloqueio ao vivo: corrida com mapa do percurso, tempo, km, ritmo, calorias, pausar e finalizar",
+    "Treino na tela de bloqueio: exercício, série atual, descanso e botão Feito, sem abrir o app",
+    "Dynamic Island: cronômetro da corrida e descanso/série do treino; segure para ver os controles",
+    "Foto e banner do perfil: escolher de Arquivos (imagem ou GIF), além da galeria",
+    "Descanso com pausar, pular e aviso no fim; avança sozinho para o próximo exercício",
+    "Configurações → Atividades ao vivo"
   ],
   "mandatory": true,
-  "published": "2026-12-02T12:08:33Z"
+  "published": "2026-12-02T12:32:35Z"
 }
