@@ -1,17 +1,15 @@
 {
-  "build": 53,
-  "version": "1.0.8",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.8-53.ipa",
-  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.8-53-live.ipa",
+  "build": 57,
+  "version": "1.0.9",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.9-57.ipa",
+  "ipaLive": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.9-57-live.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Comida com IA: foto do prato ou descrição em texto, com resumo, correção e quantidades editáveis",
-    "Montar qualquer alimento com IA (ex.: café com leite) com medidas como copo Stanley; fica no seu histórico",
-    "Seu PPL no app, separado por músculo, com rodízio e sugestões",
-    "Peso fantasma da última vez e gráfico de progressão de carga",
-    "Treinos do grupo: publique o seu e copie o dos outros",
-    "Card ao vivo na tela de bloqueio no treino e na corrida; mapa já mostra onde você está"
+    "Atualizar pelo Scarlet de novo como botão principal (instala direto); Salvar em Arquivos como alternativa",
+    "Hoje em ordem cronológica: do acordar até dormir, com horário também em Alimentação (próxima refeição), Água e Café",
+    "Rotina: corrida 6:30, café da manhã 7:45, compromissos da manhã a partir de 8:30",
+    "Academia aparece com o horário do treino da agenda"
   ],
   "mandatory": true,
-  "published": "2026-12-02T02:34:55Z"
+  "published": "2026-12-02T09:47:44Z"
 }
