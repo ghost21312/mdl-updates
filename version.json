@@ -1,18 +1,17 @@
 {
-  "build": 100,
-  "version": "1.0.20",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100.ipa",
+  "build": 104,
+  "version": "1.0.21",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Conta com usuário e senha e backup na nuvem",
-    "Arrastar para apagar e avisos corrigidos (sem academia repetida)",
-    "Assistente muda e apaga o que já existe, e remarca só um dia",
-    "Barra fixa do treino/corrida e cardio no treino",
-    "Dieta sem exercício na meta e calorias gastas na semana",
-    "Spotify, Integrações e atividades livres com clima e mar"
+    "Nutrição: meta refeita com base científica (mesma fórmula do MyFitnessPal + seu exercício real)",
+    "Escolha o ritmo para perder gordura: 🐢 leve, 🐕 normal ou 🐇 rápido",
+    "Botão \"Refazer cálculo\" para atualizar idade, altura, peso e objetivo",
+    "Macros por kg de peso: mais carboidrato para quem treina",
+    "Foto de comida conferida com a tabela TACO (sem proteína exagerada)"
   ],
   "mandatory": true,
-  "published": "2026-12-03T00:16:23Z"
+  "published": "2026-12-03T01:36:00Z"
 }
