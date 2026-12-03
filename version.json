@@ -1,18 +1,18 @@
 {
-  "build": 122,
-  "version": "1.0.28",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122.ipa",
+  "build": 128,
+  "version": "1.0.29",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Barra de baixo nativa de vidro do iPhone, com o Leo 🦁 no meio",
-    "Mais fluido: até 120 Hz nos iPhones com ProMotion",
-    "Fez antes ou depois? Mostra \"feito às 11:07 · previsto 12:00\" em cada item",
-    "Corrida: mapa de verdade na tela bloqueada",
-    "Nutrição: aviso às 20:30 do que falta de proteína e kcal",
-    "IA mais estável: troca sozinha de modelo quando um bate no limite"
+    "Treinador de corrida: plano de 5 km, 10 km, 21 km ou híbrido (academia + corrida)",
+    "Treino guiado por voz: aquecimento, tiros, ritmo alvo e \"acelera / segura\"",
+    "Dia seguinte à perna: o treino forte vira leve sozinho. Não está 100%? Um toque ajusta",
+    "Trocar exercício: 3 opções do mesmo músculo, e as trocas podem virar padrão",
+    "IA mais estável: sem \"erro 404\", com modelo reserva automático",
+    "Treinos: toque no exercício para ver o movimento animado e o vídeo de execução"
   ],
   "mandatory": true,
-  "published": "2026-12-03T15:02:44Z"
+  "published": "2026-12-03T19:20:13Z"
 }
