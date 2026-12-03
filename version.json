@@ -1,18 +1,18 @@
 {
-  "build": 118,
-  "version": "1.0.26",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118.ipa",
+  "build": 120,
+  "version": "1.0.27",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Leão 🦁: assistente na barra, entende \"1x por semana\" e mantém o horário que você pedir",
-    "Apple Saúde: sono, passos, calorias, batimentos e treinos do relógio (Amazfit pelo Zepp)",
-    "Corrida separa correndo × caminhando; adesivo sem fundo para Stories e estatísticas",
-    "Aquecimento e anilhas, jejum e exportar CSV",
-    "Nutrição: IA calibrada (copos, Stanley, porções) e aviso de rótulo errado",
+    "Leo 🦁 no centro da barra: tela cheia, faz tudo do app (só hoje × todo dia, dieta, perfil, convites)",
+    "Leo te chama de vez em quando para um papo rápido (e te provoca com o ranking)",
+    "Corrida: mapa de verdade na tela bloqueada",
+    "Nutrição: aviso às 20:30 do que falta de proteína e kcal (ou se passou da meta)",
+    "Fez antes ou depois? Mostra \"feito às 11:07 · previsto 12:00\" em cada item",
     "Crie sua conta: backup na nuvem para nunca perder seus dados"
   ],
   "mandatory": true,
-  "published": "2026-12-03T13:25:20Z"
+  "published": "2026-12-03T14:28:16Z"
 }
