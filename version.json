@@ -1,16 +1,18 @@
 {
-  "build": 108,
-  "version": "1.0.22",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108.ipa",
+  "build": 118,
+  "version": "1.0.26",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.26-118.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Notificações só nas ações principais: \"Não esqueça… faltam X min\" e no horário",
-    "Assistente enxerga seus últimos 14 dias e faz check-ins de como você está",
-    "Correu junto? Envie a corrida para o amigo; \"Iniciar agora!\" no convite",
-    "Nutrição: meta com base científica e ritmo 🐢/🐕/🐇"
+    "Leão 🦁: assistente na barra, entende \"1x por semana\" e mantém o horário que você pedir",
+    "Apple Saúde: sono, passos, calorias, batimentos e treinos do relógio (Amazfit pelo Zepp)",
+    "Corrida separa correndo × caminhando; adesivo sem fundo para Stories e estatísticas",
+    "Aquecimento e anilhas, jejum e exportar CSV",
+    "Nutrição: IA calibrada (copos, Stanley, porções) e aviso de rótulo errado",
+    "Crie sua conta: backup na nuvem para nunca perder seus dados"
   ],
   "mandatory": true,
-  "published": "2026-12-03T11:35:08Z"
+  "published": "2026-12-03T13:25:20Z"
 }
