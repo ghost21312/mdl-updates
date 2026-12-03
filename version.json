@@ -1,18 +1,18 @@
 {
-  "build": 85,
-  "version": "1.0.19",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.19-85.ipa",
+  "build": 100,
+  "version": "1.0.20",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.20-100.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Corrige o loop de atualização no Scarlet",
-    "Atualizar com Scarlet de volta: um toque, instala sozinho",
-    "Hoje mostra todos os compromissos do dia em ordem",
-    "Compromissos marcados não somem mais (corte, médico…)",
-    "Card para liberar o Calendário do iPhone",
-    "Convites: confirmado em verde, cancelar ou excluir"
+    "Conta com usuário e senha e backup na nuvem",
+    "Arrastar para apagar e avisos corrigidos (sem academia repetida)",
+    "Assistente muda e apaga o que já existe, e remarca só um dia",
+    "Barra fixa do treino/corrida e cardio no treino",
+    "Dieta sem exercício na meta e calorias gastas na semana",
+    "Spotify, Integrações e atividades livres com clima e mar"
   ],
   "mandatory": true,
-  "published": "2026-12-02T18:01:46Z"
+  "published": "2026-12-03T00:16:23Z"
 }
