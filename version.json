@@ -1,17 +1,16 @@
 {
-  "build": 104,
-  "version": "1.0.21",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.21-104.ipa",
+  "build": 108,
+  "version": "1.0.22",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.22-108.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Nutrição: meta refeita com base científica (mesma fórmula do MyFitnessPal + seu exercício real)",
-    "Escolha o ritmo para perder gordura: 🐢 leve, 🐕 normal ou 🐇 rápido",
-    "Botão \"Refazer cálculo\" para atualizar idade, altura, peso e objetivo",
-    "Macros por kg de peso: mais carboidrato para quem treina",
-    "Foto de comida conferida com a tabela TACO (sem proteína exagerada)"
+    "Notificações só nas ações principais: \"Não esqueça… faltam X min\" e no horário",
+    "Assistente enxerga seus últimos 14 dias e faz check-ins de como você está",
+    "Correu junto? Envie a corrida para o amigo; \"Iniciar agora!\" no convite",
+    "Nutrição: meta com base científica e ritmo 🐢/🐕/🐇"
   ],
   "mandatory": true,
-  "published": "2026-12-03T01:36:00Z"
+  "published": "2026-12-03T11:35:08Z"
 }
