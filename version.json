@@ -1,18 +1,18 @@
 {
-  "build": 120,
-  "version": "1.0.27",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.27-120.ipa",
+  "build": 122,
+  "version": "1.0.28",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.28-122.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Leo 🦁 no centro da barra: tela cheia, faz tudo do app (só hoje × todo dia, dieta, perfil, convites)",
-    "Leo te chama de vez em quando para um papo rápido (e te provoca com o ranking)",
-    "Corrida: mapa de verdade na tela bloqueada",
-    "Nutrição: aviso às 20:30 do que falta de proteína e kcal (ou se passou da meta)",
+    "Barra de baixo nativa de vidro do iPhone, com o Leo 🦁 no meio",
+    "Mais fluido: até 120 Hz nos iPhones com ProMotion",
     "Fez antes ou depois? Mostra \"feito às 11:07 · previsto 12:00\" em cada item",
-    "Crie sua conta: backup na nuvem para nunca perder seus dados"
+    "Corrida: mapa de verdade na tela bloqueada",
+    "Nutrição: aviso às 20:30 do que falta de proteína e kcal",
+    "IA mais estável: troca sozinha de modelo quando um bate no limite"
   ],
   "mandatory": true,
-  "published": "2026-12-03T14:28:16Z"
+  "published": "2026-12-03T15:02:44Z"
 }
