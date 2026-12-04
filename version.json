@@ -1,18 +1,18 @@
 {
-  "build": 128,
-  "version": "1.0.29",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.29-128.ipa",
+  "build": 129,
+  "version": "1.0.30",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Treinador de corrida: plano de 5 km, 10 km, 21 km ou híbrido (academia + corrida)",
-    "Treino guiado por voz: aquecimento, tiros, ritmo alvo e \"acelera / segura\"",
-    "Dia seguinte à perna: o treino forte vira leve sozinho. Não está 100%? Um toque ajusta",
-    "Trocar exercício: 3 opções do mesmo músculo, e as trocas podem virar padrão",
-    "IA mais estável: sem \"erro 404\", com modelo reserva automático",
-    "Treinos: toque no exercício para ver o movimento animado e o vídeo de execução"
+    "Ranking e grupo de volta: o app não cria mais um usuário novo sozinho ao reinstalar",
+    "Login do servidor guardado com mais segurança (não some com o iPhone bloqueado)",
+    "Perdeu a sessão? Aparece \"Entre de novo na sua conta\" no Grupo",
+    "Em Conta e backup: botão \"Entrar de novo\" para recuperar grupo e ranking",
+    "Sem internet não troca mais de usuário: só tenta de novo depois",
+    "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-03T19:20:13Z"
+  "published": "2026-12-04T00:21:04Z"
 }
