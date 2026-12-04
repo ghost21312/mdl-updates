@@ -1,18 +1,18 @@
 {
-  "build": 129,
-  "version": "1.0.30",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.30-129.ipa",
+  "build": 130,
+  "version": "1.0.31",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Ranking e grupo de volta: o app não cria mais um usuário novo sozinho ao reinstalar",
-    "Login do servidor guardado com mais segurança (não some com o iPhone bloqueado)",
-    "Perdeu a sessão? Aparece \"Entre de novo na sua conta\" no Grupo",
-    "Em Conta e backup: botão \"Entrar de novo\" para recuperar grupo e ranking",
-    "Sem internet não troca mais de usuário: só tenta de novo depois",
+    "Ranking vazio depois de reinstalar? Agora aparece o aviso \"Entre de novo na sua conta\"",
+    "Um toque e você volta para o grupo com pontos, perfil e histórico",
+    "O login fica guardado também dentro do app: reinstalar por cima não perde mais",
+    "O app não cria mais um usuário novo sozinho",
+    "Sem internet não troca de usuário: só tenta de novo depois",
     "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-04T00:21:04Z"
+  "published": "2026-12-04T01:58:28Z"
 }
