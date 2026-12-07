@@ -1,18 +1,18 @@
 {
-  "build": 130,
-  "version": "1.0.31",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.31-130.ipa",
+  "build": 132,
+  "version": "1.0.32",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Ranking vazio depois de reinstalar? Agora aparece o aviso \"Entre de novo na sua conta\"",
-    "Um toque e você volta para o grupo com pontos, perfil e histórico",
-    "O login fica guardado também dentro do app: reinstalar por cima não perde mais",
-    "O app não cria mais um usuário novo sozinho",
-    "Sem internet não troca de usuário: só tenta de novo depois",
+    "Novo: lançar corrida com o print do Strava (ou Nike, Garmin, Apple Fitness)",
+    "A IA lê distância, tempo, data e subida do print; você confere e salva",
+    "A corrida do print conta no histórico, no plano de corrida e no ranking",
+    "IA da comida mais rápida: se o modelo principal demorar, outro responde",
+    "Corrida sem GPS mostra o resumo certinho, sem mapa vazio",
     "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-04T01:58:28Z"
+  "published": "2026-12-07T11:32:20Z"
 }
