@@ -4,7 +4,7 @@
   "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
   "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132-completa.ipa",
   "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
-  "page": "https://github.com/ghost21312/mdl-updates",
+  "page": "https://medellin-iphone.vercel.app/",
   "notes": [
     "Novo: lançar corrida com o print do Strava (ou Nike, Garmin, Apple Fitness)",
     "A IA lê distância, tempo, data e subida do print; você confere e salva",
@@ -14,5 +14,6 @@
     "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-07T11:32:20Z"
+  "published": "2026-12-07T11:32:20Z",
+  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132-completa.ipa"
 }
