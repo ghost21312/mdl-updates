@@ -1,19 +1,18 @@
 {
-  "build": 132,
-  "version": "1.0.32",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132.ipa",
-  "page": "https://medellin-iphone.vercel.app/",
+  "build": 134,
+  "version": "1.0.33",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.33-134.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.33-134-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.33-134.ipa",
+  "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Novo: lançar corrida com o print do Strava (ou Nike, Garmin, Apple Fitness)",
-    "A IA lê distância, tempo, data e subida do print; você confere e salva",
-    "A corrida do print conta no histórico, no plano de corrida e no ranking",
-    "IA da comida mais rápida: se o modelo principal demorar, outro responde",
-    "Corrida sem GPS mostra o resumo certinho, sem mapa vazio",
+    "Treino mais leve: carga e repetições digitam na hora, sem travar",
+    "Toque no campo e já escreva o número novo por cima (dá para apagar tudo)",
+    "Botão OK no teclado para fechar rápido",
+    "Leo cria metas com quantidade e horário, e metas diárias sem horário",
+    "Pedir de novo uma meta que já existe atualiza a quantidade",
     "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-07T11:32:20Z",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.32-132-completa.ipa"
+  "published": "2026-12-10T20:37:53Z"
 }
