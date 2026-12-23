@@ -1,18 +1,15 @@
 {
-  "build": 139,
-  "version": "1.0.36",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139.ipa",
+  "build": 140,
+  "version": "1.0.37",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Nova tela de entrada: \"Já tenho conta\" entra e traz tudo da nuvem sozinho",
-    "Reinstalou ou o certificado caiu? Entre com usuário e senha, sem criar conta nova",
-    "Peso fantasma no treino agora mostra o seu recorde no exercício",
-    "Nova tela bloqueada do treino: preto e vermelho, anel das séries e o Leo",
-    "Check-in a cada 15 dias: fotos, peso, como foram as semanas e o resumo do período",
+    "Ajustes da sua rotina enviados para a sua conta entram sozinhos quando você abre o app",
+    "Leo mais rápido para aplicar mudanças na rotina",
     "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-23T12:34:12Z"
+  "published": "2026-12-23T13:53:49Z"
 }
