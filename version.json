@@ -1,13 +1,18 @@
 {
-  "build": 136,
-  "version": "1.0.35",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.35-136.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.35-136.ipa",
-  "ipaFull": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.35-136-completa.ipa",
-  "page": "https://medellin-iphone.vercel.app/",
+  "build": 139,
+  "version": "1.0.36",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.36-139.ipa",
+  "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Recorde no peso fantasma, check-in de 15 dias e tela bloqueada do treino em preto e vermelho"
+    "Nova tela de entrada: \"Já tenho conta\" entra e traz tudo da nuvem sozinho",
+    "Reinstalou ou o certificado caiu? Entre com usuário e senha, sem criar conta nova",
+    "Peso fantasma no treino agora mostra o seu recorde no exercício",
+    "Nova tela bloqueada do treino: preto e vermelho, anel das séries e o Leo",
+    "Check-in a cada 15 dias: fotos, peso, como foram as semanas e o resumo do período",
+    "Melhorias de estabilidade"
   ],
   "mandatory": true,
-  "published": "2026-12-16T06:32:31Z"
+  "published": "2026-12-23T12:34:12Z"
 }
