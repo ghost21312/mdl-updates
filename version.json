@@ -1,15 +1,17 @@
 {
-  "build": 140,
-  "version": "1.0.37",
-  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140.ipa",
-  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140-completa.ipa",
-  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.37-140.ipa",
+  "build": 149,
+  "version": "1.0.38",
+  "ipa": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.38-149.ipa",
+  "ipaSide": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.38-149-completa.ipa",
+  "ipaPlain": "https://raw.githubusercontent.com/ghost21312/mdl-updates/main/ipa/MDL-1.0.38-149.ipa",
   "page": "https://github.com/ghost21312/mdl-updates",
   "notes": [
-    "Ajustes da sua rotina enviados para a sua conta entram sozinhos quando você abre o app",
-    "Leo mais rápido para aplicar mudanças na rotina",
-    "Melhorias de estabilidade"
+    "Conferência da IA pela tabela TACO mais precisa (sem trocar por alimento cru, em pó ou corte errado)",
+    "Busca de alimentos acha o prato pronto primeiro (frango grelhado, feijão cozido, arroz, macarrão)",
+    "Calorias de treino e corrida sem contar duas vezes (app, relógio e Strava)",
+    "A meta acompanha o peso que você registra",
+    "Porções mais reais: colher de azeite, concha de feijão, lata de cerveja, ovo"
   ],
   "mandatory": true,
-  "published": "2026-12-23T13:53:49Z"
+  "published": "2026-12-25T03:03:12Z"
 }
